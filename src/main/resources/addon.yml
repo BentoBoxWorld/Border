@@ -1,7 +1,7 @@
 name: Border
 main: world.bentobox.border.Border
 version: ${version}${build.number}
-api-version: 3.12.0
+api-version: 3.23.7
 icon: BEDROCK
 
 prefix: Border
@@ -11,6 +11,9 @@ authors: [tastybento]
 permissions:
   '[gamemode].border.toggle':
     description: Player can use border command
+    default: op
+  '[gamemode].border.bypass':
+    description: Player is not moved back when they walk outside the border. Operators always have this.
     default: op
   '[gamemode].border.type':
     description: Player can use border type setting command

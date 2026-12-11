@@ -48,4 +48,7 @@ jobs:
             26.1
             26.1.1
             26.1.2
+            26.2
+            26.3
+            26.4
           files: ${{ github.workspace }}/target/Border-${{ github.event.release.tag_name }}.jar
